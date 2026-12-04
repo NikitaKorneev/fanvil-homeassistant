@@ -9,6 +9,8 @@ Local Home Assistant integration for **Fanvil IP door phones**. Watch the camera
 see who is calling and react to panel events in automations — directly over the device's HTTP API,
 without cloud services.
 
+<p align="center"><img src="https://raw.githubusercontent.com/NikitaKorneev/fanvil-homeassistant/main/docs/images/device-page.png" alt="Fanvil i60K in Home Assistant: door relay controls, camera streams, detectors and live call/doorbell activity" width="560"></p>
+
 ## Features
 
 | | |

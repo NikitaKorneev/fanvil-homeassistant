@@ -5,6 +5,8 @@
 Локальная интеграция Home Assistant для **IP-домофонов Fanvil**. Видео с камеры, открытие двери,
 кто звонит, события панели в автоматизациях — напрямую через HTTP API устройства, без облака.
 
+<p align="center"><img src="https://raw.githubusercontent.com/NikitaKorneev/fanvil-homeassistant/main/docs/images/device-page.png" alt="Fanvil i60K в Home Assistant: управление реле двери, потоки камеры, детекторы и события звонков в реальном времени" width="560"></p>
+
 ## Возможности
 
 | | |
