@@ -393,17 +393,17 @@ def test_action_url_request_parsing():
     data = action_url.parse_request(
         {
             "event": "incoming",
-            "mac": "0C:38:3E:63:FC:1F",
+            "mac": "0C:38:3E:12:34:56",
             "remote": "sip:100@pbx",
             "line": "0",
             "call_id": "-1",
             "display_remote": "$display_remote",
         }
     )
-    assert data == {"event": "incoming", "mac": "0c383e63fc1f", "remote": "sip:100@pbx"}
+    assert data == {"event": "incoming", "mac": "0c383e123456", "remote": "sip:100@pbx"}
     assert action_url.parse_request({"event": "rm -rf"}) is None
     assert action_url.parse_request({"event": "noise"}) == {"event": "noise"}
     assert action_url.EVENT_KEYS["noise"] == "cti.vimCti.NoiseAlarmUrl"
     assert action_url.EVENT_KEYS["input_3_reset"] == "cti.vimCti.Input3.RstUrl"
-    assert action_url.valid_ipv4("172.17.0.80")
+    assert action_url.valid_ipv4("192.0.2.80")
     assert not action_url.valid_ipv4("panel.local")
